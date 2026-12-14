@@ -1,0 +1,254 @@
+[
+  {
+    "url": "http://bigbusinessjournal.com/images/lvm_cute.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com/images/transparent copy 1.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/favicon.ico",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/bbj_logo.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/billionaire_of_the_week.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/breaking_news.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/lvm_1.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/lvm_2.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/lvm_3.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/lvm_business.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/lvm_cute.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/lvm_extreme_man.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/lvm_penis2power_graph.jpg_1",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/red_green_blue.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/search.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/transparent copy 1.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://bigbusinessjournal.com:80/images/world_markets.gif",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://en.wikipedia.org/wiki/Lorenzo_von_Matterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.balloonexplorersclub.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com/images/lvm_cute.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com/images/transparent copy 1.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/favicon.ico",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/bbj_logo.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/billionaire_of_the_week.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/breaking_news.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/lvm_1.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/lvm_2.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/lvm_3.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/lvm_business.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/lvm_cute.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/lvm_extreme_man.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/lvm_penis2power_graph.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/penissize.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/lvm_penis2power_graph.jpg_1",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/red_green_blue.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/search.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/transparent copy 1.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/search.htm",
+    "depth": 1
+  },
+  {
+    "url": "http://www.bigbusinessjournal.com:80/images/world_markets.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://www.bigbusinessjournal.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.extremitiesquarterly.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://www.myspace.com/lorenzovonmatterhorn",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://bigbusinessjournal.com:80/?",
+    "depth": 1
+  },
+  {
+    "url": "https://bigbusinessjournal.com/closed.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://bigbusinessjournal.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://www.wdtvs.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://bigbusinessjournal.com/",
+    "depth": 1
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "expected": 44,
+  "downloaded": 44,
+  "failed": 0,
+  "digest_verified": 43,
+  "digest_unavailable": 0,
+  "digest_failed": 1,
+  "external_captures": 0,
+  "missing_for_snapshot_strategy": [],
+  "missing_resources": 42,
+  "warc_records": 0,
+  "failures": [],
+  "integrity_failures": [
+    {
+      "capture": {
+        "urlkey": "com,bigbusinessjournal)/robots.txt",
+        "timestamp": "20080513180311",
+        "original": "http://bigbusinessjournal.com/robots.txt",
+        "mimetype": "text/plain",
+        "statuscode": "200",
+        "digest": "KCLY2DBXHMHZJZ4JYVZJOJA2T6NI55FC",
+        "length": "479",
+        "source": "scope",
+        "depth": 0
+      },
+      "cache_path": "a8c96abee99b98c10c2a2015a3a553523cbd67a0bcc3c691264355cfcbfd61ca.body",
+      "response_headers": {
+        "server": "nginx",
+        "date": "Sun, 13 Dec 2026 23:04:25 GMT",
+        "content-type": "text/plain; charset=utf-8",
+        "content-length": "0",
+        "connection": "close",
+        "x-archive-redirect-reason": "found capture at 20080513180309",
+        "location": "https://web.archive.org/web/20080513180309id_/http://bigbusinessjournal.com/robots.txt",
+        "server-timing": "MISS",
+        "x-app-server": "wwwb-app204-dc6",
+        "x-ts": "302",
+        "x-tr": "5301",
+        "set-cookie": "wb-p-SERVER=wwwb-app204; path=/",
+        "x-location": "All",
+        "x-as": "138238",
+        "x-rl": "0",
+        "x-na": "0",
+        "x-page-cache": "MISS",
+        "x-nid": "Smartware Technologies Pvt Ltd.",
+        "referrer-policy": "no-referrer-when-downgrade",
+        "permissions-policy": "interest-cohort=()",
+        "x-sd": "0"
+      },
+      "response_status": 302,
+      "raw_size": 0,
+      "decoded_size": 0,
+      "digest_verified": false,
+      "error": null
+    }
+  ]
+}
