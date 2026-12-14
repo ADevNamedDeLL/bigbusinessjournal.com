@@ -6,6 +6,8 @@ Archived website reconstruction based on the January 2022 Wayback Machine extrac
 
 **Click <a href="https://example.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
+The aim is to retain the original presentation, content, imagery, navigation, and overall layout while keeping recovered assets available locally where possible.
+
 ## Files
 
 - `index.html` — main website page
