@@ -16,7 +16,7 @@ The aim is to retain the original presentation, content, imagery, navigation, an
 - `images/` — recovered image assets
 - `preservation/original-extraction/` — retained source files and extraction metadata
 
-## Run locally
+## Or Run locally
 
 From this directory, run:
 
